@@ -41,7 +41,7 @@ As a gamer, I recognized that titles like *Madden NFL 13* on *PS3* were repeated
 To catch hidden duplicates, I used a `COUNTIFS` formula on **Name** and **Platform**. This helped surface entries like *Sonic the Hedgehog* on PS3, which looked similar but had different years or publishers due to missing/incorrect values.
 
 📸 **Screenshot**  
-![Name + Platform Duplicates](screenshots/02_name-platform-duplicates.png)
+![Name + Platform Duplicates](screenshots/02-name-platform-duplicates.png)
 
 ### Column: `Name`
 
